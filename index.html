@@ -3,34 +3,87 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f5f7fa" />
+  <meta name="theme-color" content="#f8f8f5" />
   <meta name="description" content="A small static website deployed with Azure Static Web Apps and GitHub Actions." />
   <title>Azure Static Web Apps | Project 02</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <span class="badge">Project 02 · Deployment</span>
-    <h1>Static sites, simply deployed.</h1>
-    <p class="intro">
-      This lightweight site demonstrates Azure Static Web Apps with GitHub Actions.
-      Once a deployment workflow is configured, pushes to its selected branch can publish updates automatically.
-    </p>
-    <dl class="meta">
-      <div>
-        <dt>Hosting</dt>
-        <dd>Azure Static Web Apps</dd>
-      </div>
-      <div>
-        <dt>Deployment</dt>
-        <dd>GitHub Actions workflow</dd>
-      </div>
-      <div>
-        <dt>Site type</dt>
-        <dd>Static HTML and CSS</dd>
-      </div>
-    </dl>
-    <a class="btn" href="./404.html">View the 404 page</a>
-  </main>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Project 02 home">
+        <span class="brand-mark" aria-hidden="true">02</span>
+        <span>Static, simply.</span>
+      </a>
+      <span class="header-note">A small deployment demo</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Azure Static Web Apps</p>
+          <h1 id="page-title">A little less busy.<br />A lot more <span>live.</span></h1>
+          <p class="hero-text">
+            A lightweight static site with a smoother way to publish. Connect a GitHub Actions workflow,
+            push an update, and let Azure take care of the deployment.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="./404.html">Explore the 404 page <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#how-it-works">How it works <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="small-note">Plain HTML and CSS · No build step required</p>
+        </div>
+
+        <aside class="deploy-card" aria-label="Illustration of the deployment flow">
+          <div class="card-topline">
+            <span class="card-caption">THE FLOW</span>
+            <span class="live-pill"><span></span> Ready to deploy</span>
+          </div>
+          <div class="flow">
+            <div class="flow-step">
+              <span class="flow-icon github-icon" aria-hidden="true">GH</span>
+              <span class="flow-copy"><strong>Your code</strong><small>GitHub repository</small></span>
+              <span class="step-number">01</span>
+            </div>
+            <div class="flow-connector" aria-hidden="true"></div>
+            <div class="flow-step">
+              <span class="flow-icon action-icon" aria-hidden="true">↗</span>
+              <span class="flow-copy"><strong>Workflow</strong><small>GitHub Actions</small></span>
+              <span class="step-number">02</span>
+            </div>
+            <div class="flow-connector" aria-hidden="true"></div>
+            <div class="flow-step">
+              <span class="flow-icon azure-icon" aria-hidden="true">A</span>
+              <span class="flow-copy"><strong>Your site</strong><small>Azure Static Web Apps</small></span>
+              <span class="step-number">03</span>
+            </div>
+          </div>
+          <div class="card-foot"><span class="foot-sparkle" aria-hidden="true">✦</span> One small push, one fresh release.</div>
+          <span class="decor decor-one" aria-hidden="true"></span>
+          <span class="decor decor-two" aria-hidden="true"></span>
+        </aside>
+      </section>
+
+      <section class="details" id="how-it-works" aria-label="Project details">
+        <div class="detail-item">
+          <span class="detail-label">HOSTING</span>
+          <strong>Azure Static Web Apps</strong>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">PUBLISHING</span>
+          <strong>GitHub Actions</strong>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">BUILT WITH</span>
+          <strong>HTML + CSS</strong>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Project 02</span>
+      <span>Thoughtfully small. Ready to grow.</span>
+    </footer>
+  </div>
 </body>
 </html>

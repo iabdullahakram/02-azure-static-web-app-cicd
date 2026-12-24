@@ -3,18 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f5f7fa" />
-  <title>Page not found | Azure Static Web Apps</title>
+  <meta name="theme-color" content="#f8f8f5" />
+  <title>Page not found | Project 02</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <span class="badge">Error 404</span>
-    <h1>Page not found.</h1>
-    <p class="intro">
-      The page may have moved or the address may be incorrect. Head back to the home page to continue.
-    </p>
-    <a class="btn" href="./index.html">Back to home</a>
-  </main>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Project 02 home">
+        <span class="brand-mark" aria-hidden="true">02</span>
+        <span>Static, simply.</span>
+      </a>
+      <span class="header-note">A small deployment demo</span>
+    </header>
+
+    <main class="error-main">
+      <section class="error-card" aria-labelledby="error-title">
+        <div class="error-art" aria-hidden="true">
+          <span class="error-orbit"></span>
+          <span class="error-number">404</span>
+          <span class="error-star star-one">✦</span>
+          <span class="error-star star-two">✳</span>
+        </div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A small detour</p>
+        <h1 id="error-title">Well, this is<br />a little <span>unexpected.</span></h1>
+        <p class="hero-text">
+          We couldn't find that page. It may have moved, or the link might be taking a day off.
+        </p>
+        <a class="button button-primary" href="./index.html"><span aria-hidden="true">←</span> Back to the homepage</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Project 02</span>
+      <span>Thoughtfully small. Ready to grow.</span>
+    </footer>
+  </div>
 </body>
 </html>
